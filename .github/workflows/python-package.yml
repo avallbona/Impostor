@@ -8,8 +8,7 @@ on:
 
 jobs:
   test:
-    # python 3.8 and 3.9 are not available for ubuntu 26.04 (ubuntu-latest)
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     strategy:
       matrix:
         django: [
@@ -23,7 +22,7 @@ jobs:
           "django>=6.0,<6.1",
           "django>=6.1,<6.2"
         ]
-        python: ["3.8", "3.9", "3.10", "3.11", "3.12", "3.13","3.14"]
+        python: ["3.10", "3.11", "3.12", "3.13", "3.14"]
         exclude:
           # django 3.2
           - django: "django>=3.2,<4.0"
@@ -57,39 +56,19 @@ jobs:
             python: "3.14"
           # django 5.0
           - django: "django>=5.0,<5.1"
-            python: "3.8"
-          - django: "django>=5.0,<5.1"
-            python: "3.9"
-          - django: "django>=5.0,<5.1"
             python: "3.14"
           # django 5.1
-          - django: "django>=5.1,<5.2"
-            python: "3.8"
-          - django: "django>=5.1,<5.2"
-            python: "3.9"
           - django: "django>=5.1,<5.2"
             python: "3.14"
           # django 5.2
           - django: "django>=5.2,<6.0"
-            python: "3.8"
-          - django: "django>=5.2,<6.0"
-            python: "3.9"
-          - django: "django>=5.2,<6.0"
             python: "3.14"
           # django 6.0
-          - django: "django>=6.0,<6.1"
-            python: "3.8"
-          - django: "django>=6.0,<6.1"
-            python: "3.9"
           - django: "django>=6.0,<6.1"
             python: "3.10"
           - django: "django>=6.0,<6.1"
             python: "3.11"
           # django 6.1
-          - django: "django>=6.1,<6.2"
-            python: "3.8"
-          - django: "django>=6.1,<6.2"
-            python: "3.9"
           - django: "django>=6.1,<6.2"
             python: "3.10"
           - django: "django>=6.1,<6.2"
