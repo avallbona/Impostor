@@ -8,7 +8,8 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # python 3.8 and 3.9 are not available for ubuntu 26.04 (ubuntu-latest)
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         django: [
