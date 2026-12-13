@@ -1,5 +1,8 @@
 # Change Log
 
+## 3.4.0 (2026-12-13)
+  * added support for django 6.1
+
 ## 3.3.0 (2026-04-05)
   * added support for django 6.0
   * added support for python 3.14
